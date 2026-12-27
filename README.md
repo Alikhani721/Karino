@@ -22,6 +22,15 @@
 - **کارینو**: اپ اصلی مشتری
 - **مدیریت کارینو**: اپ سازنده برای مدیریت مشتری‌ها، اشتراک‌ها، کدهای اتصال و پشتیبان‌ها
 
+## تصاویر
+
+<p align="center">
+<img src="screenshots/1-home.png" width="200"> <img src="screenshots/2-orders.png" width="200"> <img src="screenshots/3-new-order.png" width="200">
+</p>
+<p align="center">
+<img src="screenshots/4-report.png" width="200"> <img src="screenshots/5-customers.png" width="200"> <img src="screenshots/6-manage.png" width="200">
+</p>
+
 ## فناوری
 
 JavaScript خالص (بدون bundler)، ذخیره‌سازی IndexedDB، Capacitor 7 برای اندروید و GitHub Actions برای ساخت APK.
